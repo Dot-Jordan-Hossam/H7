@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-gray-900 font-sans">
+    <div class="max-w-[500px] w-[95%] mx-auto mt-5">
+        <!-- Form -->
+        <div class="bg-gradient-to-br from-[#00feba] to-[#5b548a] p-5 flex items-center">
+            <input type="text" id="input" class="flex-1 p-2 border border-gray-300 focus:outline-none" />
+            <button type="submit" class="add ml-3 px-4 py-2 bg-gray-900 text-white cursor-pointer">Add Task</button>
+        </div>
+
+        <!-- Tasks -->
+        <div class="tasks bg-gradient-to-br from-[#00feba] to-[#5b548a] mt-5 p-5">
+
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded-lg p-6 w-80 text-center">
+            <p class="text-gray-800 mb-4">Please Add Task</p>
+            <button id="closeModal" class="px-4 py-2 bg-gray-900 text-white rounded cursor-pointer">OK</button>
+        </div>
+    </div>
+
+    <script src="logic.js"></script>
+</body>
+
+</html>
